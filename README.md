@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-11 — [The GPU Needs an Operating System](daily/2026-12-11-gpu-needs-operating-system.md)
 - 2026-12-10 — [Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period](daily/2026-12-10-bci-electrode-array-longevity.md)
 - 2026-11-21 — [Learning Heterogeneous Tactile Representation for General Dexterous Manipulation](daily/2026-11-21-lingbot-touch-robot-tactile-sensing.md)
 - 2026-11-20 — [Intermittent gas–liquid rearrangement controls the mixing of gases in porous media](daily/2026-11-20-underground-hydrogen-storage-pore-mixing.md)
