@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-15 — [Germanium Nanoribbon PMOS with Reliable and Scaled Gate Stack for Low-Voltage CMOS Technology](daily/2026-12-15-intel-germanium-nanoribbon-cfet.md)
 - 2026-12-14 — [High-Loading All-Solid-State Lithium–Sulfur Batteries Enabled by Tailored Sulfur–Sulfide and Sulfur–Carbon Interfaces](daily/2026-12-14-lithium-sulfur-solid-state-battery.md)
 - 2026-12-13 — [Directing Near-Perfect (001) Orientation in Wafer-Scale BiOI Thin Films via Halide-Mediated van der Waals Stacking](daily/2026-12-13-aligned-bismuth-oxyiodide-wafer-films.md)
 - 2026-12-10 — [Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period](daily/2026-12-10-bci-electrode-array-longevity.md)
