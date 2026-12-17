@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-17 — [Engineered human Argonaute 2 for targeted C-to-U RNA base editing](daily/2026-12-17-ago2-rna-base-editor-alter.md)
 - 2026-12-16 — [AI Versus Hackers in Sustained Offensive Cyber Engagements](daily/2026-12-16-llm-agents-offensive-cyber-range.md)
 - 2026-12-15 — [Germanium Nanoribbon PMOS with Reliable and Scaled Gate Stack for Low-Voltage CMOS Technology](daily/2026-12-15-intel-germanium-nanoribbon-cfet.md)
 - 2026-12-14 — [High-Loading All-Solid-State Lithium–Sulfur Batteries Enabled by Tailored Sulfur–Sulfide and Sulfur–Carbon Interfaces](daily/2026-12-14-lithium-sulfur-solid-state-battery.md)
