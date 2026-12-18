@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-18 — [Workspace Models: Lightweight Robotic Memory via Saliency-Driven Supervision](daily/2026-12-18-workspace-models-robot-memory.md)
 - 2026-12-17 — [Engineered human Argonaute 2 for targeted C-to-U RNA base editing](daily/2026-12-17-ago2-rna-base-editor-alter.md)
 - 2026-12-16 — [AI Versus Hackers in Sustained Offensive Cyber Engagements](daily/2026-12-16-llm-agents-offensive-cyber-range.md)
 - 2026-12-15 — [Germanium Nanoribbon PMOS with Reliable and Scaled Gate Stack for Low-Voltage CMOS Technology](daily/2026-12-15-intel-germanium-nanoribbon-cfet.md)
