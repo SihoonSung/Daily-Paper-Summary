@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-20 — [High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure](daily/2026-12-20-nickelate-membrane-pressure-superconductivity.md)
 - 2026-12-19 — [Chip-Scale Monolithic Terahertz Engine: A Low-Voltage, Electrically Tunable Superconducting Coherent Light Source](daily/2026-12-19-superconducting-terahertz-chip-source.md)
 - 2026-12-18 — [Workspace Models: Lightweight Robotic Memory via Saliency-Driven Supervision](daily/2026-12-18-workspace-models-robot-memory.md)
 - 2026-12-17 — [Engineered human Argonaute 2 for targeted C-to-U RNA base editing](daily/2026-12-17-ago2-rna-base-editor-alter.md)
