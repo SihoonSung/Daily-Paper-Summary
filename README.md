@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-21 — [Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes](daily/2026-12-21-copper-activated-lithium-salt-cathodes.md)
 - 2026-12-20 — [High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure](daily/2026-12-20-nickelate-membrane-pressure-superconductivity.md)
 - 2026-12-19 — [Chip-Scale Monolithic Terahertz Engine: A Low-Voltage, Electrically Tunable Superconducting Coherent Light Source](daily/2026-12-19-superconducting-terahertz-chip-source.md)
 - 2026-12-18 — [Workspace Models: Lightweight Robotic Memory via Saliency-Driven Supervision](daily/2026-12-18-workspace-models-robot-memory.md)
