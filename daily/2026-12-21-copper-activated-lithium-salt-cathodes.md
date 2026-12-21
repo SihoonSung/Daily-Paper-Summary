@@ -3,13 +3,13 @@ title: "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO
 date: 2026-12-21
 topic: energy
 tags: [energy, battery, cathode-materials, lithium-ion, anionic-redox, materials-chemistry]
-source: https://www.eurekalert.org/news-releases/1154872
+source: https://doi.org/10.1038/s41563-026-02818-w
 ---
 
 Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes
 
 * Date: 2026-12-21
-* Source: https://www.eurekalert.org/news-releases/1154872
+* Source: [Nature Materials](https://doi.org/10.1038/s41563-026-02818-w) · [Press release](https://www.eurekalert.org/news-releases/1154872)
 * Topic: energy / battery materials
 * Why it matters: It turns two of the cheapest, most abundant industrial chemicals on earth — lithium carbonate and lithium sulfate — into working high-energy battery cathodes, potentially cutting dependence on nickel and cobalt.
 
@@ -35,7 +35,7 @@ Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lit
 1. 값싼 리튬 탄산염·황산염을 구리-황화물(또는 구리-셀레늄화물) 계열 화합물과 복합화하여 전극을 제작합니다.
 2. 복합체 내부의 구리 이온이 이동하면서 탄산·황산 음이온 주변의 전자 구조를 안정화시켜, 충전 시 전자를 내주고(산화) 방전 시 다시 받아들이는(환원) 반응을 반복적으로 수행할 수 있게 합니다.
 3. 이 과정에서 리튬 이온이 전극을 드나들며 약 3.6V 수준의 전압에서 충방전 사이클이 진행됩니다.
-4. 2차 보도에 따르면 구리-황화물 기반 최적화 버전은 활물질 복합체 질량 기준 754Wh/kg의 에너지밀도와 400사이클 후 72%의 용량 유지율을 보였다고 하나, 이는 1차 논문 원문이 아닌 언론 보도 기준 수치이므로 정확한 조건(질량 기준, 전해질 종류 등)은 원문 확인이 필요합니다.
+4. 최적화한 Cu₂S 기반 복합체의 에너지밀도는 복합 활물질 질량 기준 754 Wh/kg이었습니다. 별도의 Cu₂Se 기반 복합체는 200 mA/g에서 400회 충·방전한 뒤 용량의 72%를 유지했습니다.
 
 **강점**
 
@@ -45,9 +45,8 @@ Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lit
 
 **한계**
 
-* 보도된 에너지밀도·사이클 수명 수치는 활물질(복합체) 기준이며, 실제 셀(전해질, 집전체, 분리막 포함) 수준에서 어느 정도로 구현될지는 아직 불확실합니다.
+* 754 Wh/kg은 양극 복합 활물질의 질량 기준이며, 셀이나 배터리 팩 전체의 에너지밀도는 아닙니다.
 * 구리를 포함한 복합체 제조 공정의 스케일업 비용과 재현성, 장기 안정성(400사이클 이상)에 대한 추가 검증이 필요합니다.
-* 현재 수치는 1차 논문이 아닌 보도자료·2차 매체를 통해 확인한 것이라 정확한 실험 조건은 원 논문에서 재확인이 필요합니다.
 
 **알아둘 용어**
 
@@ -84,7 +83,7 @@ Lithium carbonate and lithium sulfate were long considered electrochemically ine
 1. The cheap lithium salts are combined into composite electrodes with copper-sulfide (or copper-selenide) compounds.
 2. Mobile copper ions within the composite alter the electronic environment around the carbonate/sulfate anions, enabling them to repeatedly give up electrons (oxidize) on charge and accept them back (reduce) on discharge.
 3. This drives reversible lithium insertion/extraction at roughly 3.6 V.
-4. According to secondary press coverage (not the primary paper directly), an optimized copper-sulfide version reached an energy density of about 754 Wh/kg (based on active composite mass) with 72% capacity retention after 400 cycles — figures that should be confirmed against the original paper's exact test conditions.
+4. In the optimized Cu₂S composite, the energy density was 754 Wh/kg when calculated using the mass of the active composite. A different composite, based on Cu₂Se, showed 72% capacity retention at cycle 400 in a test run at 200 mA/g.
 
 **Strengths**
 
@@ -94,9 +93,8 @@ Lithium carbonate and lithium sulfate were long considered electrochemically ine
 
 **Limitations**
 
-* The reported energy density and cycling numbers are based on active-material/composite mass, not full-cell performance including electrolyte, current collectors, and separators — real-world cell-level numbers remain to be shown.
+* The 754 Wh/kg figure uses the mass of the active cathode composite, not the mass of a complete cell or battery pack.
 * Scale-up cost, manufacturing reproducibility, and long-term (beyond 400-cycle) stability of the copper-containing composite still need independent verification.
-* Key performance figures in this summary come from secondary press coverage rather than a direct reading of the Nature Materials paper, so exact experimental conditions should be checked against the original source.
 
 **Terms to know**
 
@@ -113,6 +111,6 @@ As EV and grid-storage demand strains the supply of nickel and cobalt, this work
 
 ## My take
 
-이 연구는 "쓸모없다"고 여겨졌던 흔한 산업용 화합물에서 새로운 가치를 찾아냈다는 점에서 흥미롭지만, 현재 공개된 수치 대부분이 활물질 기준이고 1차 논문이 아닌 2차 보도를 통해 확인된 것이라 신중하게 받아들일 필요가 있습니다. 상용화 기업이 이미 존재한다는 점은 고무적이지만, 실제 셀 단위 성능과 장기 안정성 데이터가 뒤따라야 진짜 임팩트를 판단할 수 있을 것입니다.
+이 연구는 "쓸모없다"고 여겨졌던 흔한 산업용 화합물에서 새로운 가치를 찾아냈다는 점에서 흥미롭지만, 논문의 에너지밀도 수치는 복합 활물질 기준이라 실제 배터리 팩의 성능으로 해석하면 안 됩니다. 상용화 기업이 이미 존재한다는 점은 고무적이지만, 실제 셀 단위 성능과 장기 안정성 데이터가 뒤따라야 진짜 임팩트를 판단할 수 있을 것입니다.
 
-This is a genuinely interesting case of finding new value in materials long written off as useless, but most of the headline numbers available right now are composite/active-material figures sourced from secondary press rather than the primary paper, so they should be treated as provisional. The existence of a commercialization spinoff is encouraging, but full-cell performance and long-term stability data will be needed before the real-world impact can be judged.
+This is a genuinely interesting case of finding new value in materials long written off as useless, but the paper's energy-density figure uses active composite mass and should not be read as a measure of battery-pack performance. The existence of a commercialization spinoff is encouraging, but full-cell performance and long-term stability data will be needed before the real-world impact can be judged.
