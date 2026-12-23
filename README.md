@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-23 — [Multiplexed pan-soluble ligandome assaying via OASIS](daily/2026-12-23-oasis-ligandome-screening-platform.md)
 - 2026-12-22 — [Real-time decoding of quantum kirigami for fast computation with a high-rate code](daily/2026-12-22-quantum-kirigami-realtime-decoding.md)
 - 2026-12-21 — [Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes](daily/2026-12-21-copper-activated-lithium-salt-cathodes.md)
 - 2026-12-20 — [High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure](daily/2026-12-20-nickelate-membrane-pressure-superconductivity.md)
