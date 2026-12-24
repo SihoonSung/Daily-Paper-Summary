@@ -1,0 +1,130 @@
+---
+title: "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World"
+date: 2026-12-24
+topic: robotics
+tags: [robotics, humanoid, benchmark, sim-to-real, loco-manipulation, vision-language-action]
+source: https://arxiv.org/abs/2612.11498
+---
+
+Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
+
+* Date: 2026-12-24
+* Source: https://arxiv.org/abs/2612.11498
+* Topic: robotics / humanoid benchmarking and sim-to-real transfer
+* Why it matters: Humanoid robot papers routinely report high success rates in simulation, but this benchmark directly measures how much of that performance survives the jump to a real robot, giving the field a shared, quantitative way to check whether progress in simulation is real progress.
+
+## Korean Summary
+
+**한줄 요약**
+
+"Humanoid World"는 휴머노이드 로봇의 전신 이동·조작(loco-manipulation) 능력을 시뮬레이션에서부터 실제 로봇까지 일관되게 평가할 수 있도록 설계된 벤치마크입니다. 2026년 12월 arXiv에 공개되었으며(arXiv:2612.11498), 실제 가정·호텔·식당·사무실 환경을 그대로 본뜬 장면과 100가지 과제를 통해 현재 로봇 정책들이 시뮬레이션만큼 실제 환경에서 잘 작동하지 않는다는 점을 수치로 보여줍니다.
+
+**핵심 아이디어**
+
+최근 휴머노이드 로봇 연구는 모방학습(imitation learning), 비전-언어-행동(VLA) 모델, 월드 액션 모델 등 다양한 정책을 시뮬레이션에서 학습시키고 높은 성공률을 보고합니다. 그러나 이런 결과가 실제 로봇에서도 재현되는지는 제각각 다른 환경과 과제로 검증되어 비교하기 어려웠습니다. 이 논문은 실제 공간을 정밀하게 재구성한 50개 장면과 물리적으로 검증된 1,000개 자산(물체)을 바탕으로, 같은 조건에서 시뮬레이션 성능과 실제 로봇 성능을 나란히 측정할 수 있는 공통 잣대를 제공합니다.
+
+**무엇이 새로운가?**
+
+- 라이다(LiDAR)와 3D 가우시안 스플래팅(3D Gaussian Splatting)으로 실제 가정·호텔·식당·사무실 50곳을 정밀하게 재구성한 시뮬레이션 장면
+- 코딩 에이전트가 생성하고 물리적으로 검증한 1,000개의 다양한 자산(강체, 관절체, 변형체, 입자형, 액체 상호작용 포함)
+- "Humanoid Composer"라는 에이전트 기반 프레임워크로, 사람이 직접 텔레오퍼레이션하지 않고도 시뮬레이션 상에서 전신 이동·조작 시연 데이터를 자동 생성
+- 기초 상호작용(40개), 정교한 손 조작(20개), 장기 복합 과제(40개) 등 100개 과제로 구성된 과제 스위트, 그리고 동일 장면 내 평가·새로운 장면 평가·시뮬레이션-실제 전이 평가를 모두 지원하는 설계
+- 실제 Unitree G1 휴머노이드(29개 몸체 관절, 6자유도 Inspire 손)를 이용한 실측 검증
+
+**어떻게 작동하는가?**
+
+1. 실제 공간을 라이다로 스캔하고 3D 가우시안 스플래팅으로 복원해 시뮬레이션에 쓸 수 있는 50개 사실적 장면을 만듭니다.
+2. 코딩 에이전트가 각 장면에 들어갈 물체(자산)를 생성하고 물리 시뮬레이터에서 동작을 검증해 1,000개의 신뢰할 수 있는 자산 라이브러리를 구축합니다.
+3. Humanoid Composer 에이전트가 이 장면과 자산들을 조합해 전신 이동·조작 시연을 자동으로 만들어내고, 이를 기초/정교 조작/장기 복합 과제 100개로 정리합니다.
+4. 모방학습 정책, VLA 모델, 월드 액션 모델 등 대표적인 정책들을 같은 장면에서, 새로운 장면에서, 그리고 실제 Unitree G1 로봇에서 각각 평가합니다.
+5. 2차 보도에 따르면 평가된 9개 정책·과제 조합에서 시뮬레이션 성공률과 실제 성공률의 상관계수가 0.910으로 매우 높았지만, 실제 성공률은 시뮬레이션보다 평균 23.1%포인트 낮았고, 100개 과제 중 실제 로봇으로 검증된 것은 10개뿐이었다고 합니다(이 구체적 수치는 2차 자료 기준이며 원 논문 표와 다를 수 있어 확인이 필요합니다).
+
+**강점**
+
+- 시뮬레이션과 실제 로봇을 "같은 장면, 같은 과제, 같은 평가 기준"으로 직접 비교할 수 있는 드문 공개 벤치마크
+- 라이다+가우시안 스플래팅 기반 장면 재구성과 에이전트 기반 자산/시연 생성으로 데이터 수집 비용을 낮춤
+- 기초 조작부터 장기 복합 과제까지 난이도별로 설계되어 있어 연구자들이 정책의 약점을 세분화해 파악 가능
+- 현재 휴머노이드 정책들이 장기 과제와 정교한 손 조작, 새로운 장면 일반화에서 공통적으로 취약하다는 점을 실증적으로 제시
+
+**한계**
+
+- 저자 소속과 세부 수치 일부는 2차 보도(블로그, 커뮤니티 요약)를 통해서만 확인되어 원 논문 원문과 정확히 일치하는지 재확인이 필요
+- 실제 로봇 평가는 Unitree G1 한 기종에 집중되어 있고, 100개 과제 중 실제로 검증된 것은 일부에 불과한 것으로 보도됨(전체 과제에 대한 실측 데이터는 아직 제한적)
+- 장면·자산·시연 데이터와 평가 코드는 논문 발표 시점에 "공개 예정"으로 안내되어 있어, 이 글 작성 시점에 완전히 공개되었는지는 확인되지 않음
+- 벤치마크 자체가 새로운 로봇 정책을 제안하는 것이 아니라 평가 도구이므로, 여기서 드러난 격차를 줄이는 것은 후속 연구의 몫
+
+**알아둘 용어**
+
+- 휴머노이드 전신 이동·조작(Loco-Manipulation): 걷기 등 이동과 손으로 물체를 다루는 조작을 동시에 수행하는 로봇 능력
+- 시뮬레이션-실제 격차(Sim-to-Real Gap): 시뮬레이션에서 학습·평가한 성능이 실제 로봇에서는 그대로 재현되지 않는 현상
+- 3D 가우시안 스플래팅(3D Gaussian Splatting): 다수의 3D 가우시안 함수로 장면을 표현해 실사에 가까운 3D 재구성을 만드는 렌더링 기법
+- 비전-언어-행동 모델(VLA, Vision-Language-Action Model): 시각·언어 입력을 받아 로봇의 행동을 직접 출력하도록 학습된 모델
+- 월드 액션 모델(World Action Model): 환경의 변화를 예측하는 월드 모델을 활용해 행동을 계획하거나 생성하는 모델
+- 에이전트 기반 데이터 생성(Agentic Data Generation): 사람이 직접 조작(텔레오퍼레이션)하지 않고 자율 에이전트가 시뮬레이션에서 시연 데이터를 만들어내는 방식
+
+**왜 주목할 만한가?**
+
+휴머노이드 로봇 분야는 최근 다양한 정책과 모델이 쏟아지지만, 시뮬레이션 성능만으로는 실제 현장 적용 가능성을 판단하기 어렵습니다. 이 벤치마크는 "시뮬레이션에서 잘 되면 실제에서도 잘 될 것"이라는 가정을 수치로 검증할 수 있는 공통 기준을 제공한다는 점에서, 앞으로 휴머노이드 로봇 연구 성과를 보다 정직하게 비교하는 데 기여할 수 있습니다.
+
+---
+
+## English Summary
+
+**One-line summary**
+
+Humanoid World is a benchmark built to measure humanoid robot loco-manipulation consistently from simulation through to real-world deployment. Posted to arXiv in December 2026 (arXiv:2612.11498), it uses reconstructions of real homes, hotels, restaurants and offices plus 100 tasks to show, with numbers, that today's robot policies do not transfer from simulation to the real world as well as their simulated scores suggest.
+
+**Core idea**
+
+Recent humanoid robotics papers report strong simulated success rates for imitation-learning policies, vision-language-action (VLA) models and world action models, but these are typically evaluated in different environments and tasks, making it hard to tell whether reported progress generalizes to real hardware. This paper builds 50 precisely reconstructed real-world scenes and 1,000 physically validated assets so that simulated and real-robot performance can be measured side by side, on the same tasks, under the same conditions.
+
+**What is new?**
+
+- 50 simulated scenes reconstructed from real homes, hotels, restaurants and offices using LiDAR scanning and 3D Gaussian Splatting
+- 1,000 physically validated assets generated by a coding agent, covering rigid, articulated, deformable, granular and liquid interactions
+- "Humanoid Composer," an agentic framework that automatically generates whole-body loco-manipulation demonstrations in simulation without human teleoperation
+- A 100-task suite split into 40 foundational interaction tasks, 20 dexterous manipulation tasks, and 40 long-horizon compositional tasks, supporting within-scene, cross-scene and sim-to-real evaluation
+- Real-robot validation on a Unitree G1 humanoid (29 body joints, 6-DoF Inspire hands)
+
+**How does it work?**
+
+1. Real spaces are scanned with LiDAR and reconstructed with 3D Gaussian Splatting into 50 photorealistic simulated scenes.
+2. A coding agent generates candidate objects (assets) for each scene and validates their physical behavior in a simulator, producing a library of 1,000 reliable assets.
+3. The Humanoid Composer agent combines these scenes and assets to automatically generate whole-body loco-manipulation demonstrations, organized into the 100-task suite spanning basic, dexterous, and long-horizon tasks.
+4. Representative imitation-learning policies, VLA models and world action models are evaluated in the same scenes, in held-out scenes, and on the real Unitree G1 robot.
+5. According to secondary reporting, across the policy-task pairs that were actually evaluated on hardware, the correlation between simulated and real success rates was high (Pearson r ≈ 0.910), but real-robot success averaged about 23.1 percentage points lower than in simulation, and only 10 of the 100 tasks were evaluated on the real robot (these specific figures come from secondary coverage and should be checked against the paper's own tables).
+
+**Strengths**
+
+- One of the few public benchmarks that lets simulated and real-robot humanoid performance be compared directly, on matched scenes and tasks
+- LiDAR-plus-Gaussian-Splatting scene reconstruction combined with agentic asset and demonstration generation lowers the cost of building large, varied evaluation suites
+- Task difficulty is graded from basic interaction to long-horizon composition, letting researchers localize exactly where a policy breaks down
+- Provides empirical evidence that current humanoid policies share common weaknesses in long-horizon execution, dexterous manipulation, and generalization to unseen scenes
+
+**Limitations**
+
+- Some author affiliations and specific numbers are confirmed only through secondary coverage (blogs, community summaries) rather than the primary arXiv text, so they need independent verification
+- Real-robot evaluation is concentrated on a single platform (Unitree G1), and only a subset of the 100 tasks appear to have been validated on real hardware so far
+- Scenes, assets, demonstrations and evaluation code were described as forthcoming at the time of release; it is unclear whether full public release has happened by the time of this summary
+- The paper is an evaluation benchmark rather than a new robot policy, so it diagnoses the sim-to-real gap without itself proposing a fix
+
+**Terms to know**
+
+- Loco-manipulation: the combined ability to move (e.g., walk) and manipulate objects with the hands at the same time
+- Sim-to-real gap: the drop in performance seen when a policy trained or evaluated in simulation is deployed on physical hardware
+- 3D Gaussian Splatting: a rendering technique that represents a scene as many 3D Gaussian functions to produce photorealistic 3D reconstructions
+- Vision-Language-Action (VLA) model: a model trained to map visual and language inputs directly to robot actions
+- World action model: a model that uses a learned model of how the environment changes to plan or generate actions
+- Agentic data generation: producing simulated demonstration data via autonomous agents rather than human teleoperation
+
+**Why it is worth watching**
+
+Humanoid robotics is producing a steady stream of new policies and models, each reporting strong simulated results, but simulated performance alone says little about real-world readiness. By offering a shared benchmark that directly measures the gap between simulated and real performance, this work gives the field a more honest, comparable way to track whether progress in simulation is translating into progress on physical robots.
+
+---
+
+## My take
+
+이 논문은 새로운 로봇 알고리즘을 제시하기보다는, 휴머노이드 로봇 연구 전반에 꼭 필요했던 "검증 도구"를 제공한다는 점에서 의미가 있습니다. 특히 시뮬레이션과 실제 성능 사이에 상당한 격차가 있다는 것을 수치로 보여준 점은, 화려한 시뮬레이션 성공률 보고에 대한 유용한 견제 장치가 될 수 있습니다. 다만 세부 수치와 저자 정보 일부가 원 논문이 아닌 2차 보도에 의존해 확인되었고, 실제 로봇 검증 범위가 아직 제한적이라는 점은 감안해서 받아들여야 합니다.
+
+Rather than proposing a new algorithm, this paper fills a gap the humanoid robotics field clearly needed: a shared way to check whether simulated success actually holds up on real hardware. The headline finding — a large, measurable sim-to-real gap even among top-performing policies — is a useful check against overstated simulation results. That said, some specific figures and author details here were confirmed only via secondary coverage rather than the primary text, and real-robot validation so far covers only a fraction of the full task suite, so these claims should be treated as provisional pending direct confirmation from the paper itself.
