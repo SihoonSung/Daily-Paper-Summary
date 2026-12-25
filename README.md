@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-25 — [One Wheel Is Enough: Control Strategies for the 3+1 Actuator Architecture Across Small Satellite Mission Profiles](daily/2026-12-25-one-wheel-satellite-attitude-control.md)
 - 2026-12-24 — [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](daily/2026-12-24-humanoid-world-benchmark.md)
 - 2026-12-23 — [Multiplexed pan-soluble ligandome assaying via OASIS](daily/2026-12-23-oasis-ligandome-screening-platform.md)
 - 2026-12-22 — [Real-time decoding of quantum kirigami for fast computation with a high-rate code](daily/2026-12-22-quantum-kirigami-realtime-decoding.md)
