@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-28 — [IntMOSAIC: TSV-Free 3D Memory Stacking via Vertically Oriented Dies on an Organic Interposer](daily/2026-12-28-intmosaic-vertical-memory-stacking.md)
 - 2026-12-27 — [Supramolecular plastics from carbon dioxide](daily/2026-12-27-co2-supramolecular-plastic.md)
 - 2026-12-26 — [Starlink in a Box: A Statistical Evaluation Framework for Testing Congestion Control](daily/2026-12-26-starlink-congestion-control-evaluation.md)
 - 2026-12-25 — [One Wheel Is Enough: Control Strategies for the 3+1 Actuator Architecture Across Small Satellite Mission Profiles](daily/2026-12-25-one-wheel-satellite-attitude-control.md)
