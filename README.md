@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2026-12-29 — [O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition](daily/2026-12-29-oaadpr-liver-fat-brake.md)
 - 2026-12-28 — [IntMOSAIC: TSV-Free 3D Memory Stacking via Vertically Oriented Dies on an Organic Interposer](daily/2026-12-28-intmosaic-vertical-memory-stacking.md)
 - 2026-12-27 — [Supramolecular plastics from carbon dioxide](daily/2026-12-27-co2-supramolecular-plastic.md)
 - 2026-12-26 — [Starlink in a Box: A Statistical Evaluation Framework for Testing Congestion Control](daily/2026-12-26-starlink-congestion-control-evaluation.md)
