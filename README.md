@@ -4,6 +4,7 @@ A daily archive of useful recent technology paper summaries, in Korean and Engli
 
 ## Papers
 
+- 2027-01-02 — [An m7G Cap-Free, Closed-Loop mini-mRNA Platform Enabled by 5' Conjugation and Poly(A) Tail Modification](daily/2027-01-02-synthetic-mini-mrna-cancer-vaccines.md)
 - 2027-01-01 — [NASA Completes First US Aircraft-to-Ground Single-Photon Quantum Communications Link](daily/2027-01-01-nasa-quantum-aircraft-ground-link.md)
 - 2026-12-31 — [Selective catalytic oxidation of polyethylene surfaces](daily/2026-12-31-polyethylene-surface-catalytic-oxidation.md)
 - 2026-12-30 — [Motion-Driven Self-Visualizing Soft Robots Enabled by Mechanoluminescent Tubular Fibers](daily/2026-12-30-mechanoluminescent-soft-robot-fibers.md)
